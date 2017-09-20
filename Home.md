@@ -1,7 +1,7 @@
 # Welcome to the fraud-detection_supervised wiki!
 
 ## Background
-This project has been focused on the ad hoc problem of risk management in online consumer finance stemming from the recent Chinese Internet finance market. Different from the traditional credit card banking environment, the online consumer finance utilizes the "real-time" online credit approval criteria for those who cannot apply for a credit card due to credit or age limits, or someone who just desire a bunch of quick money. The relatively loose design of such products via smart phone app target at consumers of "predator borrowing", hence it is critical for the financial insitutions to charge a super high interest rate (over 20% annually) to compensate for the potential losses.
+This project has been focused on the ad hoc problem of risk management in online consumer finance stemming from the recent Chinese Internet finance market. Different from the traditional credit card banking environment, the online consumer finance utilizes the "real-time" online credit approval criteria for those who cannot apply for a credit card due to credit or age limits, or someone who just desire a bunch of quick money. The relatively loose design of such products via smart phone app target at consumers of "predator borrowing", hence it is critical for the financial insitutions to charge a super high interest rate (over 20% annually) to compensate for the potential losses, leading to "predator lending". The "predator borrowing" - "predator lending" cycle exacerbates the credit relationship between the financial institutions and the consumers
 
 ## Challenges of fraud detection in online consumer finance
 
