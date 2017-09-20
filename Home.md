@@ -7,3 +7,21 @@ This project has been focused on the ad hoc problem of risk management in online
 
 
 ![](https://image.ibb.co/bDx0G5/1.png)
+
+
+hhhhhhhhhhhhh
+
+
+![](https://image.ibb.co/d44GOk/2.png)
+
+
+
+JJJJJJJJJJJ
+
+
+![](https://image.ibb.co/hSLZ9Q/3.png)
+
+
+59626
+
+![](https://image.ibb.co/mz06Ok/4.png)
