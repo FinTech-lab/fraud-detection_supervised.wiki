@@ -5,10 +5,13 @@ This project has been focused on the ad hoc problem of risk management in online
 
 ## Challenges of fraud detection in online consumer finance
 ### 1. Concept drift
-Concept drift indicates the fact that consumer behavior changes over time due to some obvious (i.e. news like a suden increase in interest rate) or obscure reasons (i.e. ad hoc personal preference change).  
+Concept drift indicates the fact that consumer behavior changes over time due to some obvious (i.e. news like a suden increase in interest rate) or obscure reasons (i.e. ad hoc personal preference change). A static model cannot catch such change so that the results might be compromised.
 ### 2. Skewed dataset
-The amount of fraud is very few comparing with the normal users.
+The amount of fraud is very few comparing with the normal users, which blinds the classifer during the supervised training process.
 ### 3. "Big data" prevents real-time detection
+
+
+
 
 ## Methods
 ### Old-school fashion fraud detection system - Static framework
