@@ -9,7 +9,7 @@ Concept drift indicates the fact that consumer behavior changes over time due to
 ### 2. Skewed dataset
 The amount of fraud is very few comparing with the normal users, which blinds the classifer during the supervised training process.
 ### 3. "Big data" prevents real-time detection
-
+When the training data size is super large that cannot fit in the memory of a normal computer, it would take days of time to train a model. One might think that a distributed big data platform like Hadoop or Spark will solve the problem, however it might still takes quite a few time to train the model when the data size is extremely large. Moreover, it is more expensive to implement such a system.
 
 
 
