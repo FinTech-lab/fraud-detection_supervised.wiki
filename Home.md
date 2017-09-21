@@ -10,19 +10,16 @@ This project has been focused on the ad hoc problem of risk management in online
 
 ### 3. "Big data" prevents real-time detection
 
+## Methods
+### Old-school fashion fraud detection system - Static framework
 ![](https://image.ibb.co/bDx0G5/1.png)
 
 
-hhhhhhhhhhhhh
-
-
+### EasyEnsemble - Skewed & big data? Nailed it!
 ![](https://image.ibb.co/d44GOk/2.png)
 
 
-
-JJJJJJJJJJJ
-
-
+### Incremental 
 ![](https://image.ibb.co/hSLZ9Q/3.png)
 
 
