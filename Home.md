@@ -23,8 +23,10 @@ When the training data size is super large that cannot fit in the memory of a no
 
 
 ### Incremental learning - Update framework
+The updating approach adapts to changing environment by forgetting chunks at a constant rate. The last _M_ models are stored and used in a weighted ensemble based on exponential decay. EasyEnsemble has been applied before training process.
+The example below is the case of  _K_=3 and _M_=4. For each new chunk a model is trained on the _K_ latest chunks. Single models are used to predict the following chunk or can be combined into an ensemble.
 ![](https://image.ibb.co/hSLZ9Q/3.png)
 
-
 ### Incremental learning - Forget framework
+For each latest available data chunk, a model is created by keeping all previous fraudulent events and a small set of genuine events from the last _K_ chunks (_K_=2 in this case). Single models are used to predict the following chunk or can be combined with previous _M_ models into an ensemble ( _M_=4 in this case) based on exponential decay.
 ![](https://image.ibb.co/mz06Ok/4.png)
