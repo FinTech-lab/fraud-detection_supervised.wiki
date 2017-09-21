@@ -19,10 +19,9 @@ This project has been focused on the ad hoc problem of risk management in online
 ![](https://image.ibb.co/d44GOk/2.png)
 
 
-### Incremental 
+### Incremental learning - Update framework
 ![](https://image.ibb.co/hSLZ9Q/3.png)
 
 
-59626
-
+### Incremental learning - Forget framework
 ![](https://image.ibb.co/mz06Ok/4.png)
