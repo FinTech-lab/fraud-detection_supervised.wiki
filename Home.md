@@ -15,6 +15,7 @@ When the training data size is super large that cannot fit in the memory of a no
 
 ## Methods
 ### Old-school fashion fraud detection system - Static framework
+The newest _K_ data chunks are used to train the model which will be set as a "permenent" classifer to forecast the future.
 ![](https://image.ibb.co/bDx0G5/1.png)
 
 
