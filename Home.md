@@ -20,8 +20,7 @@ The newest _K_ data chunks are used to train the model which will be set as a "p
 
 
 ### EasyEnsemble - Skewed & big data? Nailed it!
-As to a rapid development online consumer finance institution, the data size is extremely large during normal intraday business. However the portion of frauds are relatively small. EasyEnsemble is a de facto oversampling method to deal with unbalanced data set. Specifically, EasyEnsemble implement boostraping technique to undersample the majority classs to the same scale as the minority class, 
-which is the same mechanism of a single undersample method. 
+As to a rapid development online consumer finance institution, the data size is extremely large during normal intraday business. However the portion of frauds are relatively small. EasyEnsemble is a de facto oversampling method to deal with unbalanced data set. Specifically, EasyEnsemble implements boostraping technique to undersample the majority classs to the same scale as the minority class. This portion of majority class will be combined with all the available minority class to train a submodel, which is the same mechanism of a single undersample method. The process will be repeated _n_ times to generate an ensemble. In other words, the minority class has been used _n_ times when the training is done.
 
 
 
