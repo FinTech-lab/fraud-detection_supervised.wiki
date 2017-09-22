@@ -5,7 +5,7 @@ This project has been focused on the ad hoc problem of risk management in online
 
 ## Challenges of fraud detection in online consumer finance
 ### 1. Concept drift
-Concept drift indicates the fact that consumer behavior changes over time due to some obvious (i.e. news like a suden increase in interest rate) or obscure reasons (i.e. ad hoc personal preference change). A static model cannot catch such change so that the results might be compromised.
+Concept drift indicates the fact that consumer behavior changes over time due to some obvious (i.e. national-wide news like a suden increase in interest rate) or obscure reasons (i.e. ad hoc personal preference change). A static model cannot catch such change so that the results might be compromised.
 ### 2. Skewed dataset
 The amount of fraud is very few comparing with the normal users, which blinds the classifer during the supervised training process.
 ### 3. "Big data" prevents real-time detection
@@ -20,7 +20,9 @@ The newest _K_ data chunks are used to train the model which will be set as a "p
 
 
 ### EasyEnsemble - Skewed & big data? Nailed it!
-![](https://image.ibb.co/d44GOk/2.png)
+As to a rapid development online consumer finance institution, the data size is extremely large during normal intraday business. However the portion of frauds are relatively small. EasyEnsemble is a de facto oversampling method to deal with unbalanced data set. Specifically, EasyEnsemble implement boostraping technique to undersample the majority classs to the same scale as the minority class, 
+which is the same mechanism of a single undersample method. 
+
 
 
 ### Incremental learning - Update framework
